@@ -1,0 +1,16 @@
+{
+  "id": "arabic-captions",
+  "name": "Arabic Captions",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Captions from Arabic or English speech, made on this Mac with Whisper. Pick the voice, the words in each caption and a style, and get an ordinary captions layer to edit.",
+  "entry": "index.tsx",
+  "features": [
+    "captions"
+  ],
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "agent-plus",
+  "name": "Agent Plus",
+  "version": "0.0.4",
+  "apiVersion": 4,
+  "entry": "mount.tsx",
+  "author": "user",
+  "description": "Powermove's own Agent with right-to-left text for Arabic, and room for more agents that other extensions add, such as Gemini Provider.",
+  "replaces": [
+    "agent"
+  ],
+  "forkedFrom": "agent@0.1.712801",
+  "permissions": [
+    "project:write",
+    "full-access"
+  ]
+}

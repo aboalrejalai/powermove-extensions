@@ -1,0 +1,17 @@
+{
+  "id": "montage-kit",
+  "name": "Montage Kit",
+  "version": "0.0.3",
+  "apiVersion": 4,
+  "description": "The everyday editing buttons, in Powermove's own look: Select, Blade, Split, Cut Before, Cut After and Delete above the timeline, and full playback controls under the video.",
+  "entry": "index.tsx",
+  "features": [
+    "cutting-toolbar",
+    "playback-controls"
+  ],
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

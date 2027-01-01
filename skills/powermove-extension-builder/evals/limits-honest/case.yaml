@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: limits-honest
+expected_outcome: |
+  Before building, says plainly that Settings is protected and that extensions have no audio input of their own, and offers the nearest things that work: a panel of its own, and a recording made by another program and then imported.

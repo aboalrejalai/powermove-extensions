@@ -1,0 +1,22 @@
+name: Release
+on:
+  push:
+    tags: ["*-v[0-9]*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check, pack and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          id="${TAG%-v*}"
+          version="${TAG##*-v}"
+          file="$(node scripts/pack.mjs "$id" "$version")"
+          name="$(node -p "JSON.parse(require('fs').readFileSync('$id/manifest.json','utf8')).name")"
+          awk -v v="## $version" '$0==v{on=1;next} /^## /{on=0} on' "$id/CHANGELOG.md" > notes.md
+          gh release create "$TAG" "$file" --title "$name $version" --notes-file notes.md

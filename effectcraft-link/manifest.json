@@ -1,0 +1,16 @@
+{
+  "id": "effectcraft-link",
+  "name": "EffectCraft Link",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Add a composition from any EffectCraft project to the timeline, rendered with a transparent background or a solid one.",
+  "entry": "index.tsx",
+  "features": [
+    "import"
+  ],
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

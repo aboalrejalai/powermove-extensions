@@ -1,0 +1,13 @@
+{
+  "id": "gemini-provider",
+  "name": "Gemini Provider",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Adds Gemini to the Agent's model button, next to Claude Code and Codex, with your own Google sign-in and no API key. Needs Agent Plus.",
+  "entry": "index.ts",
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

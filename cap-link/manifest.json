@@ -1,0 +1,16 @@
+{
+  "id": "cap-link",
+  "name": "Cap Link",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Record in Cap, then add the recording to the timeline as one video, or as separate screen, camera and sound files.",
+  "entry": "index.tsx",
+  "features": [
+    "import"
+  ],
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

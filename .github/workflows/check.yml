@@ -1,0 +1,19 @@
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Check every extension
+        run: python3 skills/powermove-extension-builder/scripts/powermove.py check $(ls -d */manifest.json | xargs -n1 dirname)
+      - name: Test
+        run: bun test
+      - name: Pack every extension
+        run: for id in $(ls -d */manifest.json | xargs -n1 dirname); do node scripts/pack.mjs "$id"; done

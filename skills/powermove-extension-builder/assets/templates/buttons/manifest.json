@@ -1,0 +1,10 @@
+{
+  "id": "__ID__",
+  "name": "__NAME__",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Say in one sentence which buttons it adds and where.",
+  "entry": "index.ts",
+  "permissions": ["project:write", "full-access"],
+  "author": "user"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "filmcraft-link",
+  "name": "FilmCraft Link",
+  "version": "0.0.1",
+  "apiVersion": 4,
+  "description": "Add the finished sequence of any FilmCraft project to the timeline.",
+  "entry": "index.tsx",
+  "features": [
+    "import"
+  ],
+  "permissions": [
+    "project:write",
+    "full-access"
+  ],
+  "author": "user"
+}

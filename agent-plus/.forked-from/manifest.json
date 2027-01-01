@@ -1,0 +1,9 @@
+{
+  "id": "agent",
+  "name": "Agent",
+  "version": "0.1.712801",
+  "apiVersion": 4,
+  "entry": "mount.tsx",
+  "author": "powermove",
+  "description": "The built-in Agent panel."
+}
